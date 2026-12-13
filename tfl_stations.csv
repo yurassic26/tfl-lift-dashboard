@@ -1,0 +1,259 @@
+LOCATION_DESCRIPTION,STEP_FREE_ACCESS_LIFT,LCS1_DESCRIPTION,Outages,Minutes OOS
+Lift - 01 - Station Building - Acton Town Stn,Y,Acton Town Stn,2,264
+Lift - 02 - Station Building - Acton Town Stn,Y,Acton Town Stn,1,376
+Lift - 01 - Station Building - Amersham Stn,Y,Amersham Stn,3,"36,706"
+Lift - 02 - Station Building - Amersham Stn,Y,Amersham Stn,5,"2,846"
+Lift - 02 - Station Building - Bank Stn,N,Bank Stn,21,"3,196"
+Lift - 03 - Station Building - Bank Stn,N,Bank Stn,9,"1,174"
+Lift - 05 - Station Building - Bank Stn,N,Bank Stn,6,950
+Lift - 06 - Station Building - Bank Stn,N,Bank Stn,4,576
+Lift - 07 - Station Building - Bank Stn,N,Bank Stn,13,"1,651"
+Lift - 08 - Station Building - Bank Stn,N,Bank Stn,6,"24,967"
+Lift - 09 - Station Building - Bank Stn,N,Bank Stn,1,73
+Lift - 10 - Station Building - Bank Stn,Y,Bank Stn,2,814
+Lift - 03 - Station Building - Battersea Power Stn,N,Battersea Power Stn,2,181
+Lift - 04 - Station Building - Battersea Power Stn,Y,Battersea Power Stn,1,112
+Lift - 05 - Station Building - Battersea Power Stn,Y,Battersea Power Stn,1,113
+Lift - 02 - Station Building - Belsize Park Stn,N,Belsize Park Stn,18,"5,180"
+Lift - 03 - Station Building - Belsize Park Stn,N,Belsize Park Stn,7,"3,391"
+Lift - 04 - Station Building - Belsize Park Stn,N,Belsize Park Stn,16,"9,852"
+Lift - 01 - Station Building - Bermondsey Stn,Y,Bermondsey Stn,10,"1,766"
+Lift - 06 - Station Building - Blackfriars Stn,Y,Blackfriars Stn,2,103
+Lift - 08 - Station Building - Blackfriars Stn,Y,Blackfriars Stn,3,256
+Lift - 01 - Station Building - Bond Street Stn,Y,Bond Street Stn,4,664
+Lift - 02 - Station Building - Bond Street Stn,Y,Bond Street Stn,2,369
+Lift - 03 - Station Building - Bond Street Stn,Y,Bond Street Stn,17,"4,141"
+Lift - 04 - Station Building - Bond Street Stn,Y,Bond Street Stn,7,888
+Lift - 07 - Station Building - Bond Street Stn,Y,Bond Street Stn,7,"1,190"
+Lift - 01 - Station Building - Borough Stn,N,Borough Stn,7,"2,025"
+Lift - 02 - Station Building - Borough Stn,N,Borough Stn,9,"1,384"
+Lift - 01 - Station Building - Brixton Stn,Y,Brixton Stn,2,591
+Lift - 02 - Station Building - Brixton Stn,Y,Brixton Stn,4,"82,254"
+Lift - 01 - Station Building - Bromley By Bow Stn,Y,Bromley By Bow Stn,1,85
+Lift - 02 - Station Building - Bromley By Bow Stn,Y,Bromley By Bow Stn,3,"12,629"
+Lift - 03 - Station Building - Caledonian Road Stn,N,Caledonian Road Stn,11,"2,665"
+Lift - 04 - Station Building - Caledonian Road Stn,N,Caledonian Road Stn,19,"5,164"
+Lift - 01 - Station Building - Canada Water Stn,Y,Canada Water Stn,36,"75,132"
+Lift - 02 - Station Building - Canada Water Stn,Y,Canada Water Stn,6,"18,274"
+Lift - 03 - Station Building - Canada Water Stn,N,Canada Water Stn,2,130
+Lift - 04 - Station Building - Canada Water Stn,Y,Canada Water Stn,9,"6,492"
+Lift - 01 - Station Building - Canary Wharf Stn,Y,Canary Wharf Stn,8,"4,216"
+Lift - 02 - Station Building - Canary Wharf Stn,Y,Canary Wharf Stn,10,"3,459"
+Lift - 01 - Station Building - Canary Wharf Stn (Elizabeth Line),Y,Canary Wharf Stn (Elizabeth Line),14,"192,957"
+Lift - 03 - Station Building - Canary Wharf Stn (Elizabeth Line),N,Canary Wharf Stn (Elizabeth Line),2,448
+Lift - 04 - Station Building - Canary Wharf Stn (Elizabeth Line),Y,Canary Wharf Stn (Elizabeth Line),5,"5,438"
+Lift - 05 - Station Building - Canary Wharf Stn (Elizabeth Line),Y,Canary Wharf Stn (Elizabeth Line),7,"5,302"
+Lift - 06 - Station Building - Canary Wharf Stn (Elizabeth Line),Y,Canary Wharf Stn (Elizabeth Line),4,"104,681"
+Lift - 01 - Station Building - Canning Town Stn,Y,Canning Town Stn,5,"6,177"
+Lift - 02 - Station Building - Canning Town Stn,Y,Canning Town Stn,4,543
+Lift - 03 - Station Building - Canning Town Stn,Y,Canning Town Stn,16,"5,890"
+Lift - 01 - Station Building - Cannon Street Stn,Y,Cannon Street Stn,4,"4,767"
+Lift - 02 - Station Building - Cannon Street Stn,Y,Cannon Street Stn,13,"3,115"
+Lift - 01 - Station Building - Chalk Farm Stn,N,Chalk Farm Stn,8,"2,271"
+Lift - 02 - Station Building - Chalk Farm Stn,N,Chalk Farm Stn,26,"85,883"
+Lift - 01 - Station Building - Cockfosters Stn,Y,Cockfosters Stn,5,"1,254"
+Lift - 01 - Forestry House - Cockfosters Stn,N,Cockfosters Stn, -   , -   
+Lift - 01 - Station Building - Covent Garden Stn,N,Covent Garden Stn,15,"4,890"
+Lift - 02 - Station Building - Covent Garden Stn,N,Covent Garden Stn,10,"2,223"
+Lift - 03 - Station Building - Covent Garden Stn,N,Covent Garden Stn,16,"5,133"
+Lift - 04 - Station Building - Covent Garden Stn,N,Covent Garden Stn,15,"5,800"
+Lift - 01 - Station Building - Custom House Stn,Y,Custom House Stn,1,144
+Lift - 03 - Station Building - Custom House,Y,Custom House Stn,5,"1,198"
+Lift - 01 - Station Building - Debden Stn,Y,Debden Stn,6,"8,581"
+Lift - 02 - Station Building - Debden Stn,Y,Debden Stn,2,517
+Lift - 03 - Station Building - Earls Court Stn,Y,Earls Court Stn,11,"111,992"
+Lift - 04 - Station Building - Earls Court Stn,Y,Earls Court Stn,19,"2,860"
+Lift - 05 - Station Building - Earls Court Stn,Y,Earls Court Stn,1,78
+Lift - 06 - Station Building - Earls Court Stn,Y,Earls Court Stn,2,"1,711"
+Lift - 01 - Station Building - East Ham Stn,Y,East Ham Stn,3,814
+Lift - 02 - Station Building - East Ham Stn,Y,East Ham Stn,4,225
+Lift - 01 - Station Building - Edgware Road Stn,N,Edgware Road Stn (BAK),8,"1,530"
+Lift - 02 - Station Building - Edgware Road Stn (Bakerloo Line),N,Edgware Road Stn (BAK),5,606
+Lift - 01 - Station Building - Edgware Stn,Y,Edgware Stn,3,"4,268"
+Lift - 02 - Station Building - Edgware Stn,Y,Edgware Stn,3,"2,775"
+Lift - 01 - Station Building - Elephant & Castle Stn,N,Elephant & Castle Stn,10,"11,216"
+Lift - 03 - Station Building - Elephant & Castle Stn,N,Elephant & Castle Stn,9,"2,798"
+Lift - 04 - Station Building - Elephant & Castle Stn,N,Elephant & Castle Stn,8,963
+Lift - 05 - Station Building - Elephant & Castle Stn,N,Elephant & Castle Stn,32,"3,223"
+Lift - 06 - Station Building - Elephant & Castle Stn,N,Elephant & Castle Stn,61,"22,485"
+Lift - 01 - Station Building - Euston Square Stn,Y,Euston Square Stn,14,"19,109"
+Lift - 02 - Station Building - Euston Square Stn,Y,Euston Square Stn,9,"1,447"
+Lift - 02 - Station Building - Farringdon Stn,Y,Farringdon Stn,4,378
+Lift - 03 - Station Building - Farringdon Stn,Y,Farringdon Stn,1,126
+Lift - 04 - Station Building - Farringdon Stn,Y,Farringdon Stn,3,886
+Lift - 05 - Station Building - Farringdon Stn,Y,Farringdon Stn,3,315
+Lift - 07 - Station Building - Farringdon Stn,Y,Farringdon Stn,25,"18,272"
+Lift - 08 - Station Building - Farringdon Stn,Y,Farringdon Stn,33,"5,424"
+Lift - 09 - Station Building - Farringdon Stn,Y,Farringdon Stn,4,319
+Lift - 01 - Station Building - Finchley Central Stn,Y,Finchley Central Stn,5,"1,790"
+Lift - 02 - Station Building - Finchley Central Stn,Y,Finchley Central Stn,10,"31,720"
+Lift - 01 - Station Building - Finsbury Park Stn,Y,Finsbury Park Stn,8,"3,905"
+Lift - 03 - Station Building - Finsbury Park Stn,Y,Finsbury Park Stn,14,"3,360"
+Lift - 01 - Station Building - Fulham Broadway Stn,Y,Fulham Broadway Stn,5,649
+Lift - 02 - Station Building - Fulham Broadway Stn,Y,Fulham Broadway Stn,1,72
+Lift - 03 - Station Building - Gloucester Road Stn,N,Gloucester Road (PIC),6,390
+Lift - 04 - Station Building - Gloucester Road Stn,N,Gloucester Road (PIC),17,"2,312"
+Lift - 01 - Station Building - Golders Green Stn,Y,Golders Green Stn,4,896
+Lift - 02 - Station Building - Golders Green Stn,Y,Golders Green Stn,4,"173,548"
+Lift - 01 - Station Building - Goodge Street Stn,N,Goodge Street Stn,33,"10,885"
+Lift - 02 - Station Building - Goodge Street Stn,N,Goodge Street Stn,25,"163,454"
+Lift - 03 - Station Building - Goodge Street Stn,N,Goodge Street Stn,26,"22,413"
+Lift - 04 - Station Building - Goodge Street Stn,N,Goodge Street Stn,14,"2,273"
+Lift - 01 - Station Building - Green Park Stn,Y,Green Park Stn,13,"28,368"
+Lift - 02 - Station Building - Green Park Stn,Y,Green Park Stn,30,"189,549"
+Lift - 03 - Station Building - Green Park Stn,N,Green Park Stn,1,198
+Lift - 04 - Station Building - Green Park Stn,Y,Green Park Stn,3,"1,308"
+Lift - 05 - Station Building - Green Park Stn,Y,Green Park Stn,10,"10,685"
+Lift - 06 - Station Building - Green Park Stn,Y,Green Park Stn,6,"3,840"
+Lift - 01 - Station Building - Greenford Stn,Y,Greenford Stn,46,"13,738"
+Lift - 01 - Station Building - Hainault Stn,Y,Hainault Stn,2,333
+Lift - 02 - Station Building - Hainault Stn,Y,Hainault Stn,6,"1,023"
+Lift - 03 - Station Building - Hainault Stn,Y,Hainault Stn,8,839
+Lift - 01 - Station Building - Hammersmith Stn,Y,Hammersmith Stn (DIS) (PIC),4,403
+Lift - 01 - Station Building - Hampstead Stn,N,Hampstead Stn,7,"2,410"
+Lift - 02 - Station Building - Hampstead Stn,N,Hampstead Stn,13,"2,356"
+Lift - 03 - Station Building - Hampstead Stn,N,Hampstead Stn,42,"18,751"
+Lift - 04 - Station Building - Hampstead Stn,N,Hampstead Stn,7,"3,607"
+Lift - 01 - Station Building - Harrow On The Hill Stn,Y,Harrow On The Hill Stn,2,348
+Lift - 02 - Station Building - Harrow On The Hill Stn,Y,Harrow On The Hill Stn,17,"74,280"
+Lift - 03 - Station Building - Harrow On The Hill Stn,Y,Harrow On The Hill Stn,4,"2,399"
+Lift - 04 - Station Building - Harrow On The Hill Stn,Y,Harrow On The Hill Stn,6,"1,920"
+Lift - 01A - Station Building - Heathrow Terminal 123 Stn,Y,"Heathrow Airport Stn (Terminal 1,2,3)",8,"18,735"
+Lift - 02 - Station Building - Heathrow Terminal 123 Stn,Y,"Heathrow Airport Stn (Terminal 1,2,3)",6,"31,298"
+Lift - 01 - Station Building - Hendon Central Stn,Y,Hendon Central Stn,9,"3,070"
+Lift - 01 - Station Building - Hillingdon Stn,Y,Hillingdon Stn,1,124
+Lift - 02 - Station Building - Hillingdon Stn,Y,Hillingdon Stn,2,185
+Lift - 01 - Station Building - Holland Park Stn,N,Holland Park Stn,2,172
+Lift - 02 - Station Building - Holland Park Stn,N,Holland Park Stn,10,"1,338"
+Lift - 01 - Station Building - Holloway Road Stn,N,Holloway Road Stn,12,"3,326"
+Lift - 02 - Station Building - Holloway Road Stn,N,Holloway Road Stn,5,"1,637"
+Lift - 01 - Station Building - Hounslow East Stn,Y,Hounslow East Stn,15,"5,806"
+Lift - 02 - Station Building - Hounslow East Stn,,Hounslow East Stn,4,"2,055"
+Lift - 01 - Station Building - Hounslow West Stn,Y,Hounslow West Stn,5,"6,785"
+Lift - 01 - Station Building - Ickenham Stn,Y,Ickenham Stn,6,"10,661"
+Lift - 02 - Station Building - Ickenham Stn,Y,Ickenham Stn,3,"8,083"
+Lift - 01 - Station Building - Kennington Stn,N,Kennington Stn,30,"96,357"
+Lift - 02 - Station Building - Kennington Stn,N,Kennington Stn,23,"148,739"
+Lift - 01 - Station Building - Kilburn Stn,Y,Kilburn Stn,5,"1,048"
+Lift - 01 - Station Building - King's Cross Stn,Y,Kings Cross Stn,2,456
+Lift - 03 - Station Building - King's Cross Stn,Y,Kings Cross Stn,9,"187,630"
+Lift - 05 - Station Building - King's Cross Stn,Y,Kings Cross Stn,22,"3,412"
+Lift - 06 - Station Building - King's Cross Stn,Y,Kings Cross Stn,7,"2,272"
+Lift - 07 - Station Building - King's Cross Stn,Y,Kings Cross Stn,14,"4,217"
+Lift - 08 - Station Building - King's Cross Stn,Y,Kings Cross Stn,6,"1,170"
+Lift - 10 - Station Building - King's Cross Stn,Y,Kings Cross Stn,13,"1,326"
+Lift - 11 - Station Building - King's Cross Stn,Y,Kings Cross Stn,13,"1,487"
+Lift - 01 - Station Building - Kingsbury Stn,Y,Kingsbury Stn,4,805
+Lift - 02 - Station Building - Kingsbury Stn,Y,Kingsbury Stn,3,"72,975"
+Lift - 01 - Station Building - Lambeth North Stn,N,Lambeth North Stn,10,"1,285"
+Lift - 02 - Station Building - Lambeth North Stn,N,Lambeth North Stn,3,649
+Lift - 01 - Station Building- Lancaster Gate Stn,N,Lancaster Gate Stn,8,"1,502"
+Lift - 02 - Station Building- Lancaster Gate Stn,N,Lancaster Gate Stn,12,"3,696"
+Lift - 02 - Station Building - Liverpool Street Stn,Y,Liverpool Street Stn,4,"2,292"
+Lift - 07 - Station Building - Liverpool Street Stn,Y,Liverpool Street Stn,4,517
+Lift - 08 - Station Building - Liverpool Street Stn,Y,Liverpool Street Stn,48,"8,294"
+Lift - 09 - Station Building - Liverpool Street Stn,Y,Liverpool Street Stn,8,"2,124"
+Lift - 02 - Station Building - London Bridge Stn,Y,London Bridge Stn,12,"2,672"
+Lift - 03 - Station Building - London Bridge Stn,Y,London Bridge Stn,5,"2,919"
+Lift - 04 - Station Building - London Bridge Stn,Y,London Bridge Stn,5,"1,058"
+Lift - 01 - Station Building - Mill Hill East Stn,Y,Mill Hill East Stn,7,"2,323"
+Lift - 04 - Station Building - Moorgate Stn,Y,Moorgate Stn,3,752
+Lift - 01 - Station Building - Morden Stn,N,Morden Stn,7,"4,906"
+Lift - 02 - Station Building - Morden Stn,N,Morden Stn,1,95
+Lift - 01 - Station Building - Mornington Crescent Stn,N,Mornington Crescent Stn,43,"147,474"
+Lift - 02 - Station Building - Mornington Crescent Stn,N,Mornington Crescent Stn,18,"2,427"
+Lift - 01 - Station Building - Newbury Park Stn,Y,Newbury Park Stn,2,"1,011"
+Lift - 02 - Station Building - Newbury Park Stn,Y,Newbury Park Stn,2,193
+Lift - 01 - Station Building - Nine Elms Stn,Y,Nine Elms,3,"102,177"
+Lift - 02 - Station Building - Nine Elms Stn,N,Nine Elms,1,124
+Lift - 1 - Station Building - North Greenwich Stn,Y,North Greenwich Stn,10,"2,206"
+Lift - 02 - Station Building - North Greenwich Stn,Y,North Greenwich Stn,12,"3,211"
+Lift - 03 - Station Building - North Greenwich Stn,N,North Greenwich Stn,1,223
+Lift - 04 - Station Building - North Greenwich Stn,Y,North Greenwich Stn,7,"42,083"
+Lift - 05 - Station Building - North Greenwich Stn,Y,North Greenwich Stn,1,"8,663"
+Lift - 01 - Station Building - Oakwood Stn,Y,Oakwood Stn,9,"1,717"
+Lift - 01 - Station Building - Old Street Stn,Y,Old Street Stn,2,174
+Lift - 01 - Station Building - Osterley Stn,Y,Osterley Stn,6,"4,804"
+Lift - 02 - Station Building - Osterley Stn,Y,Osterley Stn,3,908
+Lift - 01 - Station Building - Paddington Stn,,Paddington Stn (BAK) / Praed Street,1,50
+Lift - 13 - Station Building - Paddington Stn,Y,Paddington Stn (BAK) / Praed Street,2,343
+Lift - 06 - Station Building - Paddington Stn (Elizabeth Line),Y,Paddington Stn (Elizabeth Line),3,440
+Lift - 07 - Station Building - Paddington Stn (Elizabeth Line),Y,Paddington Stn (Elizabeth Line),2,"6,319"
+Lift - 09 - Station Building - Paddington Stn (Elizabeth Line),Y,Paddington Stn (Elizabeth Line),1,"30,305"
+Lift - 12 - Station Building - Paddington Stn (Elizabeth Line),Y,Paddington Stn (Elizabeth Line),1,370
+Lift - 03 - Station Building - Paddington Stn,Y,Paddington Suburban Stn (H&C),9,"3,858"
+Lift - 01 - Station Building - Pinner Stn,Y,Pinner Stn,2,270
+Lift - 02 - Station Building - Pinner Stn,Y,Pinner Stn,10,"16,555"
+Lift - 01 - Station Building - Queensway Stn,N,Queensway Stn,8,"1,298"
+Lift - 02 - Station Building - Queensway Stn,N,Queensway Stn,12,"12,451"
+Lift - 01 - Station Building - Regents Park Stn,N,Regents Park Stn,34,"13,914"
+Lift - 02 - Station Building - Regents Park Stn,N,Regents Park Stn,27,"3,467"
+Lift - 01 - Metroland House - Rickmansworth Stn,N,Rickmansworth Stn, -   , -   
+Lift - 01 - Station Building - Russell Square Stn,N,Russell Square Stn,16,"92,251"
+Lift - 02 - Station Building - Russell Square Stn,N,Russell Square Stn,25,"5,395"
+Lift - 03 - Station Building - Russell Square Stn,N,Russell Square Stn,19,"3,897"
+Lift - 01 - Station Building - Southfields Stn,Y,Southfields Stn,4,"75,201"
+Lift - 01 - Station Building - Southwark Stn,Y,Southwark Stn,15,"156,673"
+Lift - 02 - Station Building - Southwark Stn,Y,Southwark Stn,1,445
+Lift - 04 - Station Building - Stratford Stn,Y,Stratford Stn,13,"2,972"
+Lift - 05 - Station Building - Stratford Stn,Y,Stratford Stn,8,"13,722"
+Lift - 06 - Station Building - Stratford Stn,Y,Stratford Stn,8,"2,823"
+Lift - 07 - Station Building - Stratford Stn,Y,Stratford Stn,6,"1,548"
+Lift - 08 - Station Building - Stratford Stn,Y,Stratford Stn,103,"45,130"
+Lift - 16 - Station Building - Stratford Stn,Y,Stratford Stn,7,"1,442"
+Lift - 17 - Station Building - Stratford Stn,Y,Stratford Stn,12,"10,735"
+Lift - 01 - Station Building - Sudbury Hill Stn,Y,Sudbury Hill Stn,4,"5,360"
+Lift - 02 - Station Building - Sudbury Hill Stn,Y,Sudbury Hill Stn,1,89
+Lift - 01 - Station Building - Tottenham Court Road Stn,Y,Tottenham Court Road Stn,20,"7,991"
+Lift - 02 - Station Building - Tottenham Court Road Stn,Y,Tottenham Court Road Stn,8,"1,000"
+Lift - 03 - Station Building - Tottenham Court Road Stn,Y,Tottenham Court Road Stn,9,"3,836"
+Lift - 04 - Station Building - Tottenham Court Road Stn,Y,Tottenham Court Road Stn,15,"18,012"
+Lift - 05 - Station Building - Tottenham Court Road Stn,Y,Tottenham Court Road Stn,8,"3,381"
+Lift - 06 - Station Building - Tottenham Court Road Stn,N,Tottenham Court Road Stn,2,"1,447"
+Lift - 09 - Station Building - Tottenham Court Road Stn,N,Tottenham Court Road Stn,3,"2,344"
+Lift - 10 - Station Building - Tottenham Court Road Stn,Y,Tottenham Court Road Stn,13,"1,576"
+Lift - 12 - Station Building - Tottenham Court Road Stn,Y,Tottenham Court Road Stn,3,"1,004"
+Lift - 01 - Station Building - Tottenham Hale Stn,Y,Tottenham Hale Stn,10,"1,333"
+Lift - 01 - Station Building - Tower Hill Stn,Y,Tower Hill Stn,2,142
+Lift - 02 - Station Building - Tower Hill Stn,Y,Tower Hill Stn,6,598
+Lift - 01 - Station Building - Tufnell Park Stn,N,Tufnell Park Stn,22,"5,434"
+Lift - 02 - Station Building - Tufnell Park Stn,N,Tufnell Park Stn,10,"11,550"
+Lift - 02 - Station Building - Vauxhall Stn,Y,Vauxhall Stn,26,"84,074"
+Lift - 01 - Station Building - Victoria Stn,Y,Victoria Stn (VIC),26,"10,875"
+Lift - 02 - Station Building - Victoria Stn,Y,Victoria Stn (VIC),14,"96,758"
+Lift - 03 - Station Building - Victoria Stn,Y,Victoria Stn (VIC),10,"11,464"
+Lift - 04 - Station Building - Victoria Stn,Y,Victoria Stn (VIC),17,"6,087"
+Lift - 05 - Station Building - Victoria Stn,Y,Victoria Stn (VIC),7,"1,599"
+Lift - 06 - Station Building - Victoria Stn,Y,Victoria Stn (VIC),52,"18,449"
+Lift - 07 - Station Building - Victoria Stn,Y,Victoria Stn (VIC),23,"6,823"
+Lift - 08 - Station Building - Victoria Stn,N,Victoria Stn (VIC),3,"7,862"
+Lift - 01 - Station Building - Walthamstow Central Stn,N,Walthamstow Central Stn,23,"3,319"
+Lift - 02 - Station Building - Walthamstow Central Stn,N,Walthamstow Central Stn,9,"19,822"
+Lift - 02 - Station Building - Waterloo Stn,Y,Waterloo Stn,20,"8,512"
+Lift - 04 - Station Building - Waterloo Stn,Y,Waterloo Stn,6,"2,158"
+Stair Lift - 01 - Station Building - Waterloo Stn,Y,Waterloo Stn,1,174
+Stair Lift - 02 - Station Building - Waterloo Stn,Y,Waterloo Stn,2,"1,169"
+Lift - 01 - Crowne House - Wembley Park Stn,Y,Wembley Park Stn (MET) (JUB),7,"2,348"
+Lift - 02 - Station Building - Wembley Park Stn,Y,Wembley Park Stn (MET) (JUB),38,"11,554"
+Lift - 03 - Station Building - Wembley Park Stn,Y,Wembley Park Stn (MET) (JUB),29,"13,826"
+Lift - 04 - Station Building - Wembley Park Stn,Y,Wembley Park Stn (MET) (JUB),10,"4,699"
+Lift - 05 - Station Building - Wembley Park Stn,Y,Wembley Park Stn (MET) (JUB),43,"18,043"
+Lift - 01 - Station Building - Wembley Park Stn,N,Wembley Park Stn (MET) (JUB),3,"1,008"
+Lift - 04 - Station Building - West Ham Stn,Y,West Ham Stn,17,"10,744"
+Lift - 01 - Station Building - Westminster Stn,N,Westminster Stn,2,260
+Lift - 02 - Station Building - Westminster Stn,Y,Westminster Stn,1,175
+Lift - 03 - Station Building - Westminster Stn,Y,Westminster Stn,2,236
+Lift - 04 - Station Building - Westminster Stn,Y,Westminster Stn,6,"1,130"
+Lift - 05 - Station Building - Westminster Stn,Y,Westminster Stn,17,"17,120"
+Lift - 01 - Station Building - Whitechapel Stn,N,Whitechapel Stn,3,267
+Lift - 02 - Station Building - Whitechapel Stn,Y,Whitechapel Stn,5,906
+Lift - 03 - Station Building - Whitechapel Stn,Y,Whitechapel Stn,3,260
+Lift - 07 - Station Building - Whitechapel Stn,Y,Whitechapel Stn,5,"1,706"
+Lift - 10 - Station Building - Whitechapel Stn,Y,Whitechapel Stn,1,89
+Lift - 01 - Station Building - Wimbledon Park Stn,Y,Wimbledon Park Stn,3,634
+Lift - 02 - Station Building - Wood Lane Stn,Y,Wood Lane Stn,1,69
+Lift - 03 - Station Building - Wood Lane Stn,Y,Wood Lane Stn,3,189
+Lift - 04 - Station Building - Wood Lane Stn,Y,Wood Lane Stn,2,174
+Lift - 01 - Station Building - Woolwich Stn,Y,Woolwich Stn,10,"1,589"
+Lift - 03 - Station Building - Woolwich Stn,N,Woolwich Stn,1,104
+,,, -   , -   
