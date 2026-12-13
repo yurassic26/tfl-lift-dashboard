@@ -39,3 +39,30 @@ filtered_data = df_clean.filter(pl.col("LCS1_DESCRIPTION") == selected_station)
 # Display the filtered data
 st.write(f"Details for {selected_station}:")
 st.dataframe(filtered_data)
+
+# --- DAY 13: ADDING MACHINE LEARNING ---
+from sklearn.linear_model import LinearRegression
+import numpy as np
+
+st.subheader("Predict Future Downtime")
+
+# 1. Prepare the data for the AI
+# The Feature (X) is the number of outages. The Target (y) is the minutes out of service.
+# We drop rows with missing values so the AI doesn't get confused.
+ml_data = df_clean.drop_nulls(subset=["Outages", "Minutes OOS"])
+
+X = ml_data["Outages"].to_numpy().reshape(-1, 1)  # Feature
+y = ml_data["Minutes OOS"].to_numpy()  # Target
+
+# 2. Train the Linear Regression model
+model = LinearRegression()
+model.fit(X, y)
+
+# 3. Create a slider for the user to input a number of outages
+user_input = st.slider("If a lift has this many outages:", 1,20,5)
+
+# 4. Make the prediction
+predicted_minutes = model.predict(np.array([[user_input]]))[0]
+
+# 5. Display the result
+st.write(f"Based on historical data, we predict it will be out of service for approximately {predicted_minutes:.0f} minutes.")
